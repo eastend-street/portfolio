@@ -1,8 +1,6 @@
 import React from 'react';
 import Link from 'next/link';
 import styled from 'styled-components';
-import { EMAIL } from 'constants/info';
-import ExternalLink from 'components/shared/ExternalLink';
 
 const Header: React.FC = () => (
   <Container id="header">
@@ -13,9 +11,6 @@ const Header: React.FC = () => (
       <Link href="/#about">
         <EachNav>ABOUT</EachNav>
       </Link>
-      <ExternalLink href={`mailto:${EMAIL}`}>
-        <EachNav>EMAIL</EachNav>
-      </ExternalLink>
     </Nav>
   </Container>
 );

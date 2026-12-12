@@ -18,6 +18,7 @@ const Footer: React.FC = () => (
 export default Footer;
 
 const Container = styled.footer`
+  background-color: #fff;
   text-align: center;
   padding: 8rem 0 3rem;
   ${mq('xs')} {
