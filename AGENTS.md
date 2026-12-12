@@ -6,7 +6,7 @@ Personal portfolio website for Jun Yamada, built with Next.js (Pages Router), Re
 
 - `npm run dev` — Start the Next.js development server
 - `npm run build` — Create an optimized production build (`next build`)
-- `npm test` — Run Jest unit tests
+- `npm test` — Run Vitest unit tests
 - `npm run lint` — Run `oxlint` and ESLint (`eslint .`)
 - `npm run format` — Format files with `oxfmt`
 - `npm run format:check` — Check formatting with `oxfmt`

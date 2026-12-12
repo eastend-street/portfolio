@@ -10,7 +10,7 @@ Website: https://junyamada.vercel.app/
 - React
 - Tailwind CSS
 - TypeScript
-- Jest
+- Vitest
 - React Testing Library
 - Storybook
 - Vercel
