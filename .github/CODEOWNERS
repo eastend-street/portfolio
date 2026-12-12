@@ -9,3 +9,4 @@
 /playwright.config.ts @eastend-street
 /vitest.config.mts @eastend-street
 /stryker.config.mjs @eastend-street
+/lighthouserc.json @eastend-street
