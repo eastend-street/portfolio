@@ -7,7 +7,7 @@ interface ExternalLinkProps {
   target?: string;
 }
 
-export default function ExternalLink({
+export function ExternalLink({
   name = '',
   href,
   target = '_blank',

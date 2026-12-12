@@ -1,7 +1,7 @@
 import Image from 'next/image';
 import SKILLS from 'constants/skills';
 
-export default function Skills() {
+export function Skills() {
   return (
     <div className="mt-16">
       <h4 className="text-[1.3rem] opacity-70 mt-12 mb-0">Specialties:</h4>

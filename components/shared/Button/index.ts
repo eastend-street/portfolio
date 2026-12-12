@@ -1,4 +1,2 @@
-import Button from './Button';
-import LinkButton from './LinkButton';
-
-export { Button, LinkButton };
+export { Button } from './Button';
+export { LinkButton } from './LinkButton';

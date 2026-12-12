@@ -1,6 +1,6 @@
 import type { Meta, StoryObj } from '@storybook/nextjs';
 
-import About from './About';
+import { About } from './About';
 
 const meta: Meta<typeof About> = {
   title: 'Components/About',
