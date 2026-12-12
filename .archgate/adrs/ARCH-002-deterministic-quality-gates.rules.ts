@@ -9,6 +9,8 @@ const REQUIRED_SCRIPTS = [
   'check',
   'test',
   'test:e2e',
+  'test:mutation',
+  'check:lhci',
 ] as const;
 
 export default {
