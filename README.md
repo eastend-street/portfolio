@@ -1,68 +1,30 @@
 # Portfolio
 
-This is my portfolio website to show frontend development works🎓 &nbsp;Made by Next.js(React).
+Personal portfolio website for Jun Yamada, built with Next.js (React), TypeScript, and Tailwind CSS.
 
-<br/>
-
-Website: &nbsp; https://junyamada.vercel.app/
-
-[![hero](https://user-images.githubusercontent.com/43656115/102743280-ffc90f00-430b-11eb-9fb2-9abab11c9923.png)](https://junyamada.vercel.app/)
-<br/>
-<br/>
-
+Website: https://junyamada.vercel.app/
 
 ## Technologies
 
 - Next.js
 - React
-- React hooks
-- Styled-components
-- TypeScript (JavaScript)
+- Tailwind CSS
+- TypeScript
 - Jest
 - React Testing Library
 - Storybook
 - Vercel
 
-<br/>
-
-
 ## Directory Structure
 
 ```
- components/
-   COMPONENT_NAME/
-    |-- COMPONENT_NAME.tsx  -----components with styled-components
-
- constants/
-
- lib/    --- Util functions like getting markdown path
-
- pages/  --- Each page with dymanic routing
-
- public/ --- image files
-
- styles/ --- Common styles like global style, breakpoints, color variables
-
- types/  --- Commonn type definitions
-
- works/  --- My works markdown files for each page
-
+components/  --- UI components with colocated tests and stories
+constants/   --- Static site metadata and skills data
+pages/       --- Next.js Pages Router
+public/      --- Static image assets
+styles/      --- Global CSS (Tailwind CSS) and fonts
 ```
-
-<br/>
-<br/>
-
-
-## Initial Mockup
-
-![portfolio-ui](https://user-images.githubusercontent.com/43656115/76182313-a3806e80-6181-11ea-8bc5-8a1634ab9c6b.png)
-
-<br/>
-<br/>
-
 
 ## Author
 
 [eastend-street](https://github.com/eastend-street)
-
-<br/>

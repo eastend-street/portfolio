@@ -1,10 +1,6 @@
 /**
  * @type {import('next').NextConfig}
  */
-const nextConfig = {
-  compiler: {
-    styledComponents: true,
-  },
-};
+const nextConfig = {};
 
 module.exports = nextConfig;
