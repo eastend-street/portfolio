@@ -33,22 +33,22 @@ jobs:
               );
             }
 
-            if (isPR && !/^(feat|fix|chore|docs|refactor|ci)\([a-z0-9._-]+\):\s+/.test(title)) {
+            if (isPR && !/^(feat|fix|chore|docs|refactor|ci|test)\([a-z0-9._-]+\):\s+/.test(title)) {
               errors.push(
-                `PR title must start with "{type}({branch_name}): " using a standard prefix (feat, fix, chore, docs, refactor, ci) (received: "${title}").`
+                `PR title must start with "{type}({branch_name}): " using a standard prefix (feat, fix, chore, docs, refactor, ci, test) (received: "${title}").`
               );
             }
 
-            if (!/##\s+English\b/.test(body)) {
+            if (!/##\s+English(?:\s|$)/m.test(body)) {
               errors.push(`${kind} body must include a "## English" section.`);
             }
 
-            if (!/##\s+日本語\b/.test(body)) {
+            if (!/##\s+日本語(?:\s|$)/m.test(body)) {
               errors.push(`${kind} body must include a "## 日本語" section.`);
             }
 
-            const englishIndex = body.search(/##\s+English\b/);
-            const japaneseIndex = body.search(/##\s+日本語\b/);
+            const englishIndex = body.search(/##\s+English(?:\s|$)/m);
+            const japaneseIndex = body.search(/##\s+日本語(?:\s|$)/m);
             if (englishIndex !== -1 && japaneseIndex !== -1 && englishIndex > japaneseIndex) {
               errors.push(`${kind} body must place "## English" before "## 日本語".`);
             }

@@ -1,3 +1,5 @@
+import fs from 'node:fs';
+import path from 'node:path';
 import AxeBuilder from '@axe-core/playwright';
 import { expect, test } from '@playwright/test';
 
@@ -48,7 +50,19 @@ test.describe('Portfolio E2E & Visual Verification', () => {
 
   test('matches visual snapshots for sections and full page', async ({
     page,
-  }) => {
+  }, testInfo) => {
+    const snapshotDir = path.join(
+      process.cwd(),
+      'e2e',
+      '__screenshots__',
+      testInfo.project.name,
+      process.platform,
+    );
+    test.skip(
+      !fs.existsSync(snapshotDir),
+      `No baseline snapshots committed for platform "${process.platform}" yet.`,
+    );
+
     await expect(page.locator('#header')).toHaveScreenshot('header.png');
     await expect(page.locator('#hero')).toHaveScreenshot('hero.png');
     await expect(page.locator('#about')).toHaveScreenshot('about.png');

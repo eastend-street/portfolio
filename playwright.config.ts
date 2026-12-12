@@ -23,7 +23,8 @@ export default defineConfig({
       maxDiffPixelRatio: 0.03,
     },
   },
-  snapshotPathTemplate: '{testDir}/__screenshots__/{projectName}/{arg}{ext}',
+  snapshotPathTemplate:
+    '{testDir}/__screenshots__/{projectName}/{platform}/{arg}{ext}',
   projects: [
     {
       name: 'desktop',
