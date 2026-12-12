@@ -35,6 +35,8 @@ Include a visual summary in **both** `## English` (`### Summary`) and `## 日本
   2. Exact pass/fail results
   3. Screenshots from Playwright (`e2e/__screenshots__/`) showing the rendered UI / visual diff.
 
-## 4. Merge Danger
+## 4. Merge Danger & Impact Analysis
 
-- State **Door** (`two-way` if easily revertible, `one-way` if destructive/irreversible) and **Blast Radius** (`low`, `medium`, `high`).
+- Run `npm run analyze:impact` (e.g. `npm run analyze:impact -- --base origin/main --head HEAD`) to inspect the reverse-dependency graph, distant hops (`>= 3`), and cross-domain impact.
+- State **Door** (`two-way` if easily revertible, `one-way` if destructive/irreversible) and **Blast Radius** (`low`, `medium`, `high`), reflecting any distant or cross-domain impact detected.
+- Note: `.github/workflows/impact-graph.yml` also automatically posts/updates the Mermaid impact graph as a PR comment.
