@@ -1,8 +1,8 @@
 import Image from 'next/image';
-import ContentWrapper from 'components/shared/ContentWrapper';
-import Skills from './Skills';
+import { ContentWrapper } from 'components/shared/ContentWrapper';
+import { Skills } from './Skills';
 
-export default function About() {
+export function About() {
   return (
     <div id="about" className="bg-white pt-20 pb-40 max-[600px]:py-12">
       <ContentWrapper>

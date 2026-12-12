@@ -1,10 +1,10 @@
 import Image from 'next/image';
-import ExternalLink from 'components/shared/ExternalLink';
+import { ExternalLink } from 'components/shared/ExternalLink';
 import { GITHUB_URL, LINKEDIN_URL } from 'constants/info';
 
 const CURRENT_YEAR = new Date().getFullYear();
 
-export default function Footer() {
+export function Footer() {
   return (
     <footer className="bg-white text-center pt-32 pb-12 max-[600px]:py-12">
       <div className="flex justify-center items-center gap-4">

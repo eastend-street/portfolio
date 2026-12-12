@@ -1,5 +1,5 @@
 import Link, { LinkProps } from 'next/link';
-import Button from './Button';
+import { Button } from './Button';
 
 interface LinkButtonProps extends LinkProps {
   name: string;
@@ -7,7 +7,7 @@ interface LinkButtonProps extends LinkProps {
   target?: string;
 }
 
-export default function LinkButton({
+export function LinkButton({
   name,
   href,
   target = '_self',

@@ -1,6 +1,6 @@
 import { render, screen } from '@testing-library/react';
 import SKILLS from 'constants/skills';
-import About from './About';
+import { About } from './About';
 
 describe('<About/>', () => {
   test('Render without crashing', () => {

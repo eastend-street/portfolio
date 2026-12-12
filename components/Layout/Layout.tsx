@@ -1,7 +1,7 @@
 import type { ReactNode } from 'react';
 import Head from 'next/head';
-import Header from 'components/Header';
-import Footer from 'components/Footer';
+import { Header } from 'components/Header';
+import { Footer } from 'components/Footer';
 
 import { SITE } from 'constants/info';
 
@@ -9,7 +9,7 @@ interface LayoutProps {
   children: ReactNode;
 }
 
-export default function Layout({ children }: LayoutProps) {
+export function Layout({ children }: LayoutProps) {
   return (
     <>
       <Head>
