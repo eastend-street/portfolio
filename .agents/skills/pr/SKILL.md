@@ -18,11 +18,11 @@ Follow this workflow whenever creating a Pull Request in this repository:
 
 Include a visual summary in **both** `## English` (`### Summary`) and `## 日本語` (`### 概要`):
 
-- **For UI changes**: Use a side-by-side **As-Is (Before) / To-Be (After)** screenshot comparison table with fixed-width `<img>` tags (`width="400"`) so Retina images do not overflow:
+- **For UI changes**: Use a side-by-side **As-Is (Before) / To-Be (After)** screenshot comparison table with fixed-width `<img>` tags (`width="100%"`) so Retina images do not overflow:
   ```markdown
-  | Before (As-Is)                                    | After (To-Be)                                   |
-  | :------------------------------------------------ | :---------------------------------------------- |
-  | <img src="BEFORE_URL" width="400" alt="Before" /> | <img src="AFTER_URL" width="400" alt="After" /> |
+  | Before (As-Is)                                     | After (To-Be)                                    |
+  | :------------------------------------------------- | :----------------------------------------------- |
+  | <img src="BEFORE_URL" width="100%" alt="Before" /> | <img src="AFTER_URL" width="100%" alt="After" /> |
   ```
   - Wrap secondary viewports (e.g., mobile or per-section matrices) inside `<details><summary>...</summary>...</details>`.
 - **For non-UI / architecture / CI changes**: Lead with a concise **Mermaid flowchart (`flowchart LR`) with emoji icons** (`🎨`, `🧩`, `⚙️`, `🧪`, `🛡️`) or an abstract **SVG diagram** saved under `.github/pr-assets/`.

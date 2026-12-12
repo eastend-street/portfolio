@@ -3,13 +3,13 @@
 ### Summary
 
 <!-- Choose the clearest visual for this PR:
-  - UI change: Before (As-Is) vs After (To-Be) screenshot comparison table using <img src="..." width="400" />
+  - UI change: Before (As-Is) vs After (To-Be) screenshot comparison table using <img src="..." width="100%" />
   - Logic / Architecture / CI change: Mermaid diagram with emoji icons or SVG diagram
 -->
 
-| Before (As-Is)                                  | After (To-Be)                                  |
-| :---------------------------------------------- | :--------------------------------------------- |
-| <img src="" width="400" alt="Before (As-Is)" /> | <img src="" width="400" alt="After (To-Be)" /> |
+| Before (As-Is)                                   | After (To-Be)                                   |
+| :----------------------------------------------- | :---------------------------------------------- |
+| <img src="" width="100%" alt="Before (As-Is)" /> | <img src="" width="100%" alt="After (To-Be)" /> |
 
 ### Changes
 
@@ -36,13 +36,13 @@
 ### 概要
 
 <!-- このPRに最適な視覚表現を記載してください（英語側と同じ図・比較表を日本語ラベルで記載）：
-  - UI 変更がある場合: <img src="..." width="400" /> を使った Before (As-Is) / After (To-Be) 比較表
+  - UI 変更がある場合: <img src="..." width="100%" /> を使った Before (As-Is) / After (To-Be) 比較表
   - ロジック / 構成 / CI 変更の場合: 絵文字アイコン付き Mermaid 図 または SVG 図
 -->
 
-| 変更前（As-Is）                                  | 変更後（To-Be）                                  |
-| :----------------------------------------------- | :----------------------------------------------- |
-| <img src="" width="400" alt="変更前（As-Is）" /> | <img src="" width="400" alt="変更後（To-Be）" /> |
+| 変更前（As-Is）                                   | 変更後（To-Be）                                   |
+| :------------------------------------------------ | :------------------------------------------------ |
+| <img src="" width="100%" alt="変更前（As-Is）" /> | <img src="" width="100%" alt="変更後（To-Be）" /> |
 
 ### 変更内容
 
