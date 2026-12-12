@@ -1,5 +1,5 @@
-import Image from 'next/image';
 import { ContentWrapper } from 'components/shared/ContentWrapper';
+import Image from 'next/image';
 import { Skills } from './Skills';
 
 export function About() {

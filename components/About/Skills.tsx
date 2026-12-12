@@ -1,5 +1,5 @@
-import Image from 'next/image';
 import SKILLS from 'constants/skills';
+import Image from 'next/image';
 
 export function Skills() {
   return (

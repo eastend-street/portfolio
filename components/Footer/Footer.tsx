@@ -1,6 +1,6 @@
-import Image from 'next/image';
 import { ExternalLink } from 'components/shared/ExternalLink';
 import { GITHUB_URL, LINKEDIN_URL } from 'constants/info';
+import Image from 'next/image';
 
 const CURRENT_YEAR = new Date().getFullYear();
 

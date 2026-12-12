@@ -7,4 +7,13 @@ pre-commit:
       stage_fixed: true
     lint:
       glob: '*.{js,jsx,ts,tsx,mjs}'
-      run: npx oxlint {staged_files} && npx eslint {staged_files}
+      run: npx oxlint --fix {staged_files} && npx eslint --fix {staged_files}
+      stage_fixed: true
+
+pre-push:
+  parallel: true
+  commands:
+    typecheck:
+      run: npm run typecheck
+    test:
+      run: npm test

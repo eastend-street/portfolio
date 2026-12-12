@@ -4,5 +4,13 @@
   "singleQuote": true,
   "printWidth": 80,
   "sortPackageJson": false,
-  "ignorePatterns": [".next"]
+  "sortImports": {
+    "newlinesBetween": false
+  },
+  "ignorePatterns": [
+    ".next",
+    "node_modules",
+    "next-env.d.ts",
+    "storybook-static"
+  ]
 }

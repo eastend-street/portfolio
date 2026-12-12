@@ -1,5 +1,4 @@
 import type { Meta, StoryObj } from '@storybook/nextjs';
-
 import { Hero } from './Hero';
 
 const meta: Meta<typeof Hero> = {

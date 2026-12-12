@@ -1,5 +1,4 @@
 import type { Meta, StoryObj } from '@storybook/nextjs';
-
 import { Footer } from './Footer';
 
 const meta: Meta<typeof Footer> = {

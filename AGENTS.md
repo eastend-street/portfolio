@@ -8,6 +8,9 @@ Personal portfolio website for Jun Yamada, built with Next.js (Pages Router), Re
 - `npm run build` — Create an optimized production build (`next build`)
 - `npm test` — Run Vitest unit tests
 - `npm run lint` — Run `oxlint` and ESLint (`eslint .`)
+- `npm run typecheck` — Run TypeScript type check (`tsc --noEmit`)
+- `npm run check:unused` — Detect unused files, exports, and dependencies (`knip`)
+- `npm run check` — Run all quality gates (`format:check`, `lint`, `typecheck`, `check:unused`, `test`)
 - `npm run format` — Format files with `oxfmt`
 - `npm run format:check` — Check formatting with `oxfmt`
 - `npm run storybook` — Start Storybook on port 6006

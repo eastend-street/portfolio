@@ -1,9 +1,8 @@
-import type { ReactNode } from 'react';
-import Head from 'next/head';
-import { Header } from 'components/Header';
 import { Footer } from 'components/Footer';
-
+import { Header } from 'components/Header';
 import { SITE } from 'constants/info';
+import Head from 'next/head';
+import type { ReactNode } from 'react';
 
 interface LayoutProps {
   children: ReactNode;
