@@ -37,6 +37,9 @@ jobs:
       - name: Check unused code and dependencies
         run: npm run check:unused
 
+      - name: Check architectural ADRs
+        run: npm run check:arch
+
       - name: Run unit tests
         run: npm test
 
