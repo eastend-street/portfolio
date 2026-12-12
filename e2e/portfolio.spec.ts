@@ -1,3 +1,4 @@
+import AxeBuilder from '@axe-core/playwright';
 import { expect, test } from '@playwright/test';
 
 test.describe('Portfolio E2E & Visual Verification', () => {
@@ -63,5 +64,16 @@ test.describe('Portfolio E2E & Visual Verification', () => {
 
     await page.getByRole('link', { name: 'Go to Homepage' }).click();
     await expect(page).toHaveURL('/');
+  });
+
+  test('has no automatically detectable accessibility violations', async ({
+    page,
+  }) => {
+    const accessibilityScanResults = await new AxeBuilder({ page })
+      .exclude('nextjs-portal')
+      // Preserve existing brand palette (#aea9a5 / opacity-70); track contrast separately.
+      .disableRules(['color-contrast'])
+      .analyze();
+    expect(accessibilityScanResults.violations).toEqual([]);
   });
 });

@@ -1,0 +1,51 @@
+name: Bilingual Issue & PR Check
+
+on:
+  pull_request:
+    types: [opened, edited, synchronize, reopened]
+  issues:
+    types: [opened, edited, reopened]
+
+jobs:
+  bilingual-format:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Validate bilingual title and body
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const payload = context.payload.pull_request || context.payload.issue;
+            const kind = context.payload.pull_request ? 'PR' : 'Issue';
+            const title = payload.title || '';
+            const body = payload.body || '';
+
+            const errors = [];
+
+            const hasSeparator = title.includes('/');
+            const hasJapanese = /[\u3040-\u309F\u30A0-\u30FF\u4E00-\u9FFF]/.test(title);
+            const hasEnglish = /[A-Za-z]/.test(title);
+
+            if (!hasSeparator || !hasEnglish || !hasJapanese) {
+              errors.push(
+                `${kind} title must follow "English title / 日本語タイトル" (received: "${title}").`
+              );
+            }
+
+            if (!/##\s+English\b/.test(body)) {
+              errors.push(`${kind} body must include a "## English" section.`);
+            }
+
+            if (!/##\s+日本語\b/.test(body)) {
+              errors.push(`${kind} body must include a "## 日本語" section.`);
+            }
+
+            const englishIndex = body.search(/##\s+English\b/);
+            const japaneseIndex = body.search(/##\s+日本語\b/);
+            if (englishIndex !== -1 && japaneseIndex !== -1 && englishIndex > japaneseIndex) {
+              errors.push(`${kind} body must place "## English" before "## 日本語".`);
+            }
+
+            if (errors.length > 0) {
+              core.setFailed(errors.join('\n'));
+            }
