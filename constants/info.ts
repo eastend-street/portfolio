@@ -10,6 +10,5 @@ export const SITE = {
   androidIconPath: '/assets/images/logo/android-touch-icon.png',
 };
 
-export const EMAIL = 'jun.yamada0097@gmail.com';
 export const GITHUB_URL = 'https://github.com/eastend-street';
 export const LINKEDIN_URL = 'https://www.linkedin.com/in/jun-yamada-0097/';
