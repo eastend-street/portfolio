@@ -59,10 +59,7 @@ styles/      --- Global CSS (Tailwind CSS v4) and fonts
 
 This repository uses deterministic quality gates—including Git hooks (`lefthook`), anti-escape and boundary ESLint rules, ArchGate ADRs, Stryker mutation testing, Playwright visual/a11y tests, Lighthouse CI, and bilingual Issue/PR checks.
 
-For full details, see:
-
-- [Engineering Harness & Quality Gates (English)](./docs/harness.md)
-- [エンジニアリングハーネス & 品質ゲート (日本語)](./docs/harness.ja.md)
+For full details, see [Engineering Harness & Quality Gates](./docs/harness.md).
 
 ## Author
 
