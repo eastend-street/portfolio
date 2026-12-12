@@ -7,25 +7,33 @@ description: Create clear, scannable, bilingual (English / 日本語) Pull Reque
 
 Follow this workflow whenever creating a Pull Request in this repository:
 
-## 1. Title & Language Rules
+## 1. Branch & Title Format
 
-- **Title format**: `English title / 日本語タイトル`
-- **Body format**: Always write the **English** section first, followed by the **日本語** section (`---` separator between them).
-- Follow `.github/pull_request_template.md`.
+- **Branch prefix**: Always use a standard prefix (`feat/`, `fix/`, `chore/`, `docs/`, `refactor/`, `ci/`).
+- **Title format**: `{branch_name}: English title / 日本語タイトル`
+  - Example: `feat/add-footer-linkedin: Add LinkedIn link to footer / フッターに LinkedIn リンクを追加`
+- **Body format**: Always write the **English** section first, followed by the **日本語** section (`---` separator between them), following `.github/pull_request_template.md`.
 
-## 2. Visual Diagram in Summary (No Walls of Text)
+## 2. Visual Summary in BOTH English and Japanese Sections
 
-- Lead `## Summary` / `## 概要` with the clearest visual representation of the change instead of long paragraphs:
-  - Prefer an **abstract, icon-rich SVG diagram** (e.g., saved under `.github/pr-assets/` or `pr-screenshots` branch and embedded with `<img src="..." />`) or a **Mermaid flowchart (`graph LR` / `graph TD`) with emoji icons** (`🎨`, `🧩`, `⚙️`, `🧪`, `🛡️`).
-  - Keep text inside nodes short and scannable; focus on what changed and how data/dependencies flow.
+Include a visual summary in **both** `## English` (`### Summary`) and `## 日本語` (`### 概要`):
+
+- **For UI changes**: Use a side-by-side **As-Is (Before) / To-Be (After)** screenshot comparison table with fixed-width `<img>` tags (`width="400"`) so Retina images do not overflow:
+  ```markdown
+  | Before (As-Is)                                    | After (To-Be)                                   |
+  | :------------------------------------------------ | :---------------------------------------------- |
+  | <img src="BEFORE_URL" width="400" alt="Before" /> | <img src="AFTER_URL" width="400" alt="After" /> |
+  ```
+  - Wrap secondary viewports (e.g., mobile or per-section matrices) inside `<details><summary>...</summary>...</details>`.
+- **For non-UI / architecture / CI changes**: Lead with a concise **Mermaid flowchart (`flowchart LR`) with emoji icons** (`🎨`, `🧩`, `⚙️`, `🧪`, `🛡️`) or an abstract **SVG diagram** saved under `.github/pr-assets/`.
 
 ## 3. Verification & Playwright Screenshots
 
-- Run `npm run check` and `npm run test:e2e` (or `npm run test:e2e:update` when UI changes are intentional).
+- Run `npm run check`, `npm run check:arch`, and `npm run test:e2e` (or `npm run test:e2e:update` when UI changes are intentional).
 - Post a **PR comment** containing:
   1. Each test case added or verified for this PR
   2. Exact pass/fail results
-  3. Screenshots from Playwright (`e2e/__screenshots__/` or uploaded evidence) showing the rendered UI / visual diff.
+  3. Screenshots from Playwright (`e2e/__screenshots__/`) showing the rendered UI / visual diff.
 
 ## 4. Merge Danger
 

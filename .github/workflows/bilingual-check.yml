@@ -16,7 +16,8 @@ jobs:
         with:
           script: |
             const payload = context.payload.pull_request || context.payload.issue;
-            const kind = context.payload.pull_request ? 'PR' : 'Issue';
+            const isPR = Boolean(context.payload.pull_request);
+            const kind = isPR ? 'PR' : 'Issue';
             const title = payload.title || '';
             const body = payload.body || '';
 
@@ -29,6 +30,12 @@ jobs:
             if (!hasSeparator || !hasEnglish || !hasJapanese) {
               errors.push(
                 `${kind} title must follow "English title / 日本語タイトル" (received: "${title}").`
+              );
+            }
+
+            if (isPR && !/^(feat|fix|chore|docs|refactor|ci|test)\/[a-z0-9._-]+:\s+/.test(title)) {
+              errors.push(
+                `PR title must start with "{branch_name}: " using a standard prefix (feat/, fix/, chore/, docs/, refactor/, ci/, test/) (received: "${title}").`
               );
             }
 
