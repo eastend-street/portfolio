@@ -18,7 +18,10 @@
     "test:watch": "jest --watch",
     "storybook": "storybook dev -p 6006",
     "build-storybook": "storybook build",
-    "lint": "eslint ."
+    "lint": "oxlint && eslint .",
+    "format": "oxfmt .",
+    "format:check": "oxfmt --check .",
+    "prepare": "lefthook install"
   },
   "devDependencies": {
     "@storybook/addon-links": "^11.0.5",
@@ -38,6 +41,9 @@
     "eslint-plugin-prettier": "^5.5.7",
     "jest": "^30.5.2",
     "jest-environment-jsdom": "^30.5.2",
+    "lefthook": "^2.3.2",
+    "oxfmt": "^0.82.0",
+    "oxlint": "^1.97.0",
     "postcss": "^8.5.35",
     "prettier": "^3.10.2",
     "storybook": "^11.0.5",

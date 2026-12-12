@@ -7,7 +7,9 @@ Personal portfolio website for Jun Yamada, built with Next.js (Pages Router), Re
 - `npm run dev` — Start the Next.js development server
 - `npm run build` — Create an optimized production build (`next build`)
 - `npm test` — Run Jest unit tests
-- `npm run lint` — Run ESLint (`eslint .`)
+- `npm run lint` — Run `oxlint` and ESLint (`eslint .`)
+- `npm run format` — Format files with `oxfmt`
+- `npm run format:check` — Check formatting with `oxfmt`
 - `npm run storybook` — Start Storybook on port 6006
 - `npm run build-storybook` — Build static Storybook
 
@@ -22,7 +24,7 @@ Personal portfolio website for Jun Yamada, built with Next.js (Pages Router), Re
 ## Conventions
 
 - Styling uses Tailwind CSS v4 (`@tailwindcss/postcss` in `postcss.config.mjs` and `styles/globals.css`).
-- Linting uses ESLint flat config (`eslint.config.mjs`) with `eslint-config-next` and `eslint-config-prettier`.
+- Linting and formatting use `oxlint` (`.oxlintrc.json`), ESLint flat config (`eslint.config.mjs`), and `oxfmt` (`.oxfmtrc.json`), with `lefthook` (`lefthook.yml`) running pre-commit checks.
 - Keep changes minimal and verify with `npm test`, `npm run lint`, and `npm run build`.
 
 <!-- BEGIN:nextjs-agent-rules -->

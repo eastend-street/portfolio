@@ -2,6 +2,8 @@ import Image from 'next/image';
 import ExternalLink from 'components/shared/ExternalLink';
 import { GITHUB_URL, LINKEDIN_URL } from 'constants/info';
 
+const CURRENT_YEAR = new Date().getFullYear();
+
 export default function Footer() {
   return (
     <footer className="bg-white text-center pt-32 pb-12 max-[600px]:py-12">
@@ -26,7 +28,7 @@ export default function Footer() {
         </ExternalLink>
       </div>
       <p className="text-center text-[#aea9a5] mt-4">
-        &copy; Jun Yamada {new Date().getFullYear()} All rights reserved.
+        &copy; Jun Yamada {CURRENT_YEAR} All rights reserved.
       </p>
     </footer>
   );

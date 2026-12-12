@@ -1,0 +1,10 @@
+pre-commit:
+  parallel: true
+  commands:
+    format:
+      glob: '*.{js,jsx,ts,tsx,mjs,json,css,md}'
+      run: npx oxfmt {staged_files}
+      stage_fixed: true
+    lint:
+      glob: '*.{js,jsx,ts,tsx,mjs}'
+      run: npx oxlint {staged_files} && npx eslint {staged_files}
