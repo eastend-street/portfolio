@@ -13,9 +13,6 @@ const Header: React.FC = () => (
       <Link href="/#about" passHref>
         <EachNav>ABOUT</EachNav>
       </Link>
-      <Link href="/#works" passHref>
-        <EachNav>WORKS</EachNav>
-      </Link>
       <ExternalLink href={`mailto:${EMAIL}`}>
         <EachNav>EMAIL</EachNav>
       </ExternalLink>
