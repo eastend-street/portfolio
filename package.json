@@ -27,6 +27,7 @@
     "typecheck": "tsc --noEmit",
     "check:unused": "knip",
     "check:arch": "archgate check",
+    "analyze:impact": "node scripts/analyze-impact.mjs",
     "check": "npm run format:check && npm run lint && npm run typecheck && npm run check:unused && npm test",
     "format": "oxfmt .",
     "format:check": "oxfmt --check .",
