@@ -8,7 +8,7 @@ const buttonData = [
   {
     name: 'Resume',
     type: 'link',
-    url: 'resume_jun_yamada.pdf',
+    url: '/resume_jun_yamada.pdf',
   },
   {
     name: 'Email',

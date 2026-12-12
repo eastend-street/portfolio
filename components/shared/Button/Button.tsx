@@ -2,7 +2,9 @@ import React from 'react';
 import styled from 'styled-components';
 import mq from 'styles/mediaQuery';
 
-const Button: React.FC = (props) => <StyledButton {...props} />;
+const Button: React.FC<React.PropsWithChildren> = (props) => (
+  <StyledButton {...props} />
+);
 
 export default Button;
 

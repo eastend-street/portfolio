@@ -14,11 +14,8 @@ const LinkButton: React.FC<LinkButtonProps> = ({
   target = '_self',
   ...restProps
 }) => (
-  <Link href={href} passHref {...restProps}>
-    {/* eslint-disable-next-line jsx-a11y/anchor-is-valid */}
-    <a target={target} data-testid={`link-${name}`}>
-      <Button>{name}</Button>
-    </a>
+  <Link href={href} target={target} data-testid={`link-${name}`} {...restProps}>
+    <Button>{name}</Button>
   </Link>
 );
 
