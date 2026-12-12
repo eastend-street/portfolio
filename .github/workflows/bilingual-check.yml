@@ -33,9 +33,9 @@ jobs:
               );
             }
 
-            if (isPR && !/^(feat|fix|chore|docs|refactor|ci)\/[a-z0-9._-]+:\s+/.test(title)) {
+            if (isPR && !/^(feat|fix|chore|docs|refactor|ci)\([a-z0-9._-]+\):\s+/.test(title)) {
               errors.push(
-                `PR title must start with "{branch_name}: " using a standard prefix (feat/, fix/, chore/, docs/, refactor/, ci/) (received: "${title}").`
+                `PR title must start with "{type}({branch_name}): " using a standard prefix (feat, fix, chore, docs, refactor, ci) (received: "${title}").`
               );
             }
 
