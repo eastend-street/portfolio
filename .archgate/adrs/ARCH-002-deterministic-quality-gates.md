@@ -13,7 +13,7 @@ Relying on prose rules alone leads to probabilistic drift. All enforceable check
 
 ## Decision
 
-`package.json` must define the standard quality gate scripts: `format:check`, `lint`, `typecheck`, `check:unused`, `check:arch`, `check`, `test`, and `test:e2e`.
+`package.json` must define the standard quality gate scripts: `format:check`, `lint`, `typecheck`, `check:unused`, `check:arch`, `check`, `test`, `test:e2e`, `test:mutation`, and `check:lhci`. Furthermore, the `main` branch must be protected by GitHub Branch Protection requiring CI status checks (`check`, `e2e`, `lighthouse`, `bilingual-format`) before merging.
 
 ## Do's and Don'ts
 
