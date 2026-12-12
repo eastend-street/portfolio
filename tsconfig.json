@@ -15,8 +15,9 @@
     "isolatedModules": true,
     "noEmit": true,
     "jsx": "react-jsx",
-    "incremental": true
+    "incremental": true,
+    "types": ["vitest/globals", "node"]
   },
-  "include": ["next-env.d.ts", "setupTests.js", "**/*.ts", "**/*.tsx"],
+  "include": ["next-env.d.ts", "setupTests.ts", "**/*.ts", "**/*.tsx"],
   "exclude": ["node_modules"]
 }
