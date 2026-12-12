@@ -1,5 +1,13 @@
 {
   "$schema": "./node_modules/oxlint/configuration_schema.json",
   "plugins": ["typescript", "react", "nextjs", "jsx-a11y"],
-  "ignorePatterns": [".next", "node_modules", "next-env.d.ts"]
+  "ignorePatterns": [".next", "node_modules", "next-env.d.ts"],
+  "overrides": [
+    {
+      "files": [".archgate/adrs/*.rules.ts"],
+      "rules": {
+        "typescript/triple-slash-reference": "off"
+      }
+    }
+  ]
 }

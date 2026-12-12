@@ -10,6 +10,7 @@ export const ignoresConfig = [
       'storybook-static/**',
       'playwright-report/**',
       'test-results/**',
+      '.archgate/**',
       'next-env.d.ts',
     ],
   },
