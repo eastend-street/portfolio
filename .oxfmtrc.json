@@ -11,6 +11,8 @@
     ".next",
     "node_modules",
     "next-env.d.ts",
-    "storybook-static"
+    "storybook-static",
+    "playwright-report",
+    "test-results"
   ]
 }

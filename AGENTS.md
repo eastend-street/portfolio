@@ -7,6 +7,8 @@ Personal portfolio website for Jun Yamada, built with Next.js (Pages Router), Re
 - `npm run dev` — Start the Next.js development server
 - `npm run build` — Create an optimized production build (`next build`)
 - `npm test` — Run Vitest unit tests
+- `npm run test:e2e` — Run Playwright E2E and visual regression tests
+- `npm run test:e2e:update` — Update Playwright baseline screenshots
 - `npm run lint` — Run `oxlint` and ESLint (`eslint .`)
 - `npm run typecheck` — Run TypeScript type check (`tsc --noEmit`)
 - `npm run check:unused` — Detect unused files, exports, and dependencies (`knip`)
