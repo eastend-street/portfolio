@@ -9,9 +9,9 @@ Follow this workflow whenever creating a Pull Request in this repository:
 
 ## 1. Branch & Title Format
 
-- **Branch prefix**: Always use a standard prefix (`feat/`, `fix/`, `chore/`, `docs/`, `refactor/`, `ci/`).
-- **Title format**: `{branch_name}: English title / 日本語タイトル`
-  - Example: `feat/add-footer-linkedin: Add LinkedIn link to footer / フッターに LinkedIn リンクを追加`
+- **Branch prefix**: Always use a standard prefix (`feat/`, `fix/`, `chore/`, `docs/`, `refactor/`, `ci/`), e.g. `feat/add-footer-linkedin`.
+- **Title format**: `{type}({branch_name}): English title / 日本語タイトル`
+  - Example: `feat(add-footer-linkedin): Add LinkedIn link to footer / フッターに LinkedIn リンクを追加`
 - **Body format**: Always write the **English** section first, followed by the **日本語** section (`---` separator between them), following `.github/pull_request_template.md`.
 
 ## 2. Visual Summary in BOTH English and Japanese Sections
