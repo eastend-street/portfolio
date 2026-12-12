@@ -1,0 +1,10 @@
+# Protect deterministic quality gates, harness rules, and CI workflows
+/eslint/ @eastend-street
+/eslint.config.mjs @eastend-street
+/.archgate/ @eastend-street
+/.github/ @eastend-street
+/e2e/ @eastend-street
+/lefthook.yml @eastend-street
+/knip.json @eastend-street
+/playwright.config.ts @eastend-street
+/vitest.config.mts @eastend-street

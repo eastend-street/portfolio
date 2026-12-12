@@ -30,7 +30,9 @@ Personal portfolio website for Jun Yamada, built with Next.js (Pages Router), Re
 
 - Styling uses Tailwind CSS v4 (`@tailwindcss/postcss` in `postcss.config.mjs` and `styles/globals.css`).
 - Linting and formatting use `oxlint` (`.oxlintrc.json`), ESLint flat config (`eslint.config.mjs`), and `oxfmt` (`.oxfmtrc.json`), with `lefthook` (`lefthook.yml`) running pre-commit checks.
-- Keep changes minimal and verify with `npm test`, `npm run lint`, and `npm run build`.
+- Keep changes minimal and verify with `npm run check`, `npm run check:arch`, `npm run test:e2e`, and `npm run build`.
+- Create an Issue before starting work, and write all Issues and PRs in bilingual format (`English / 日本語` in titles; `## English` before `## 日本語` in bodies).
+- Follow `.github/pull_request_template.md` and `.agents/skills/pr/SKILL.md` when creating PRs.
 
 <!-- BEGIN:nextjs-agent-rules -->
 
