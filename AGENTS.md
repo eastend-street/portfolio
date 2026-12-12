@@ -1,3 +1,30 @@
+# Portfolio
+
+Personal portfolio website for Jun Yamada, built with Next.js (Pages Router), React, TypeScript, and `styled-components`.
+
+## Commands
+
+- `npm run dev` — Start the Next.js development server
+- `npm run build` — Create an optimized production build (`next build`)
+- `npm test` — Run Jest unit tests
+- `npm run lint` — Run ESLint (`eslint .`)
+- `npm run storybook` — Start Storybook on port 6006
+- `npm run build-storybook` — Build static Storybook
+
+## Project Structure
+
+- `pages/` — Next.js Pages Router (`index.tsx`, `_app.tsx`, `_document.tsx`, `404.tsx`)
+- `components/` — UI components (`Header`, `Hero`, `About`, `Footer`, `Layout`, `shared/`) with colocated `*.test.tsx` and `*.stories.tsx`
+- `constants/` — Static site metadata (`info.ts`) and skills (`skills.ts`)
+- `styles/` — Theme (`theme.tsx`), global styles (`GlobalStyle.ts`), responsive breakpoints (`mediaQuery.ts`), and fonts (`fonts.css`)
+- `public/` — Static images and assets
+
+## Conventions
+
+- Styling uses `styled-components` with Next.js SWC compiler support (`compiler.styledComponents: true` in `next.config.js`).
+- Linting uses ESLint flat config (`eslint.config.mjs`) with `eslint-config-next` and `eslint-config-prettier`.
+- Keep changes minimal and verify with `npm test`, `npm run lint`, and `npm run build`.
+
 <!-- BEGIN:nextjs-agent-rules -->
 
 ## This is NOT the Next.js you know
