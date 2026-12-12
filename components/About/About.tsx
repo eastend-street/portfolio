@@ -1,93 +1,36 @@
 import React from 'react';
-import styled from 'styled-components';
 
 import ContentWrapper from 'components/shared/ContentWrapper';
-
-import mq from 'styles/mediaQuery';
 import Skills from './Skills';
 
 const About: React.FC = () => (
-  <Container id="about">
+  <div id="about" className="bg-white pt-20 pb-40 max-[600px]:py-12">
     <ContentWrapper>
-      <Title>ABOUT</Title>
-      <Wrapper>
-        <PhotoSection>
-          <Profile src="assets/images/profile.png" alt="profile" />
-        </PhotoSection>
-        <AboutSection>
-          <Name>Jun Yamada</Name>
-          <Intro>
+      <h2 className="text-[2.125rem] text-center mb-20 max-[600px]:mb-12">
+        ABOUT
+      </h2>
+      <div className="flex w-[80%] mx-auto max-[960px]:flex-col max-[600px]:w-[90%]">
+        <div className="text-center flex-1">
+          <img
+            src="assets/images/profile.png"
+            alt="profile"
+            className="max-w-[50%] mx-auto"
+          />
+        </div>
+        <div className="flex-1">
+          <h3 className="text-[2rem] font-normal m-0 max-[600px]:mt-8 max-[600px]:text-center">
+            Jun Yamada
+          </h3>
+          <p className="text-[1.1rem] leading-[1.8rem] mb-0 max-[600px]:mt-8">
             Front end engineer with 8&#43; years of experience in software and
             systems engineering. Specializes in React, TypeScript, and
             JavaScript. Keen on writing readable and maintainable code.
-          </Intro>
+          </p>
           <Skills />
-        </AboutSection>
-      </Wrapper>
+        </div>
+      </div>
     </ContentWrapper>
-  </Container>
+  </div>
 );
 
 export default About;
-
-const Container = styled.div`
-  background-color: #fff;
-  padding-top: 5rem;
-  padding-bottom: 10rem;
-  ${mq('xs')} {
-    padding: 3rem 0;
-  }
-`;
-
-const Title = styled.h2`
-  font-size: 2.125rem;
-  text-align: center;
-  margin-bottom: 5rem;
-  ${mq('xs')} {
-    margin-bottom: 3rem;
-  }
-`;
-
-const Wrapper = styled.div`
-  display: flex;
-  width: 80%;
-  margin: 0 auto;
-  ${mq('sm')} {
-    flex-direction: column;
-  }
-  ${mq('xs')} {
-    width: 90%;
-  }
-`;
-
-const PhotoSection = styled.div`
-  text-align: center;
-  flex: 50%;
-`;
-
-const Profile = styled.img`
-  max-width: 50%;
-`;
-
-const AboutSection = styled.div`
-  flex: 50%;
-`;
-
-const Name = styled.h3`
-  font-size: 2rem;
-  font-weight: normal;
-  margin: 0;
-  ${mq('xs')} {
-    margin-top: 2rem;
-    text-align: center;
-  }
-`;
-
-const Intro = styled.p`
-  font-size: 1.1rem;
-  line-height: 1.8rem;
-  margin-bottom: 0;
-  ${mq('xs')} {
-    margin-top: 2rem;
-  }
-`;

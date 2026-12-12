@@ -1,34 +1,16 @@
 import React from 'react';
-import styled from 'styled-components';
 import { LinkButton } from 'components/shared/Button';
 
 const NotFound: React.FC = () => (
-  <Container>
-    <Title>404 Page not found</Title>
-    <Description>
+  <div className="min-h-screen flex flex-col justify-center items-center">
+    <h1 className="text-[1.5rem] text-center">404 Page not found</h1>
+    <p className="text-center">
       Sorry, I couldn&apos;t find the page...
       <br />
       Please click the button below to go back to the Homepage.
-    </Description>
+    </p>
     <LinkButton name="Go to Homepage" href="/" target="_self" />
-  </Container>
+  </div>
 );
 
 export default NotFound;
-
-const Container = styled.div`
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-`;
-
-const Title = styled.h1`
-  font-size: 1.5rem;
-  text-align: center;
-`;
-
-const Description = styled.p`
-  text-align: center;
-`;

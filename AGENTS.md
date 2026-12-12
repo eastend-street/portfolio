@@ -1,6 +1,6 @@
 # Portfolio
 
-Personal portfolio website for Jun Yamada, built with Next.js (Pages Router), React, TypeScript, and `styled-components`.
+Personal portfolio website for Jun Yamada, built with Next.js (Pages Router), React, TypeScript, and Tailwind CSS.
 
 ## Commands
 
@@ -16,12 +16,12 @@ Personal portfolio website for Jun Yamada, built with Next.js (Pages Router), Re
 - `pages/` — Next.js Pages Router (`index.tsx`, `_app.tsx`, `_document.tsx`, `404.tsx`)
 - `components/` — UI components (`Header`, `Hero`, `About`, `Footer`, `Layout`, `shared/`) with colocated `*.test.tsx` and `*.stories.tsx`
 - `constants/` — Static site metadata (`info.ts`) and skills (`skills.ts`)
-- `styles/` — Theme (`theme.tsx`), global styles (`GlobalStyle.ts`), responsive breakpoints (`mediaQuery.ts`), and fonts (`fonts.css`)
+- `styles/` — Global styles (`globals.css`, Tailwind CSS v4) and fonts (`fonts.css`)
 - `public/` — Static images and assets
 
 ## Conventions
 
-- Styling uses `styled-components` with Next.js SWC compiler support (`compiler.styledComponents: true` in `next.config.js`).
+- Styling uses Tailwind CSS v4 (`@tailwindcss/postcss` in `postcss.config.mjs` and `styles/globals.css`).
 - Linting uses ESLint flat config (`eslint.config.mjs`) with `eslint-config-next` and `eslint-config-prettier`.
 - Keep changes minimal and verify with `npm test`, `npm run lint`, and `npm run build`.
 

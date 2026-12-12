@@ -7,7 +7,6 @@
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "react-gtm-module": "^2.0.11",
-    "styled-components": "^6.7.0",
     "typescript": "^5.9.3"
   },
   "scripts": {
@@ -24,6 +23,7 @@
   "devDependencies": {
     "@storybook/addon-links": "^11.0.5",
     "@storybook/nextjs": "^11.0.5",
+    "@tailwindcss/postcss": "^4.3.5",
     "@testing-library/dom": "^10.4.2",
     "@testing-library/jest-dom": "^8.0.0",
     "@testing-library/react": "^16.3.3",
@@ -38,8 +38,10 @@
     "eslint-plugin-prettier": "^5.5.7",
     "jest": "^30.5.2",
     "jest-environment-jsdom": "^30.5.2",
+    "postcss": "^8.5.35",
     "prettier": "^3.10.2",
-    "storybook": "^11.0.5"
+    "storybook": "^11.0.5",
+    "tailwindcss": "^4.3.5"
   },
   "engines": {
     "node": ">=22.0.0"

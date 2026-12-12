@@ -1,25 +1,35 @@
 import React from 'react';
-import styled from 'styled-components';
 
 import SKILLS from 'constants/skills';
-import mq from 'styles/mediaQuery';
 
 const Skills: React.FC = () => (
-  <Container>
-    <SubHeading>Specialties:</SubHeading>
-    <Specialties>
+  <div className="mt-16">
+    <h4 className="text-[1.3rem] opacity-70 mt-12 mb-0">Specialties:</h4>
+    <div className="flex">
       {SKILLS.specialties.map((skill) => (
-        <WrapSkillLogo key={skill.name}>
-          <SkillsLogo src={skill.imagePath} alt={skill.name} />
-          <SkillName>{skill.name}</SkillName>
-        </WrapSkillLogo>
+        <div
+          key={skill.name}
+          className="text-center mt-2 mr-12 max-[960px]:mr-8 max-[600px]:mr-4 max-[400px]:mr-2 max-[400px]:mb-4"
+        >
+          <img
+            src={skill.imagePath}
+            alt={skill.name}
+            className="h-12 mx-auto"
+          />
+          <div className="mt-4">{skill.name}</div>
+        </div>
       ))}
-    </Specialties>
-    <SubHeading>Other Skills:</SubHeading>
-    <StyledUl>
+    </div>
+    <h4 className="text-[1.3rem] opacity-70 mt-12 mb-0">Other Skills:</h4>
+    <ul className="mt-[0.2rem] pl-0 list-none">
       {SKILLS.otherSkills.map((category) => (
-        <StyledLi key={category.name}>
-          <Category>{category.name}:</Category>
+        <li
+          key={category.name}
+          className="text-[1.1rem] mb-2 leading-[1.8rem]"
+        >
+          <span className="font-sans text-inherit opacity-70">
+            {category.name}:
+          </span>
           <span>
             &nbsp;
             {category.skills.map((techName, index) => (
@@ -30,66 +40,10 @@ const Skills: React.FC = () => (
               </span>
             ))}
           </span>
-        </StyledLi>
+        </li>
       ))}
-    </StyledUl>
-  </Container>
+    </ul>
+  </div>
 );
 
 export default Skills;
-
-const Container = styled.div`
-  margin-top: 4rem;
-`;
-
-const SubHeading = styled.h4`
-  font-size: 1.3rem;
-  opacity: 0.7;
-  margin: 3rem 0 0;
-`;
-
-const Specialties = styled.div`
-  display: flex;
-`;
-
-const WrapSkillLogo = styled.div`
-  text-align: center;
-  margin: 0.5rem 3rem 0 0;
-  ${mq('sm')} {
-    margin-right: 2rem;
-  }
-  ${mq('xs')} {
-    margin-right: 1rem;
-  }
-  ${mq('xxxs')} {
-    margin-right: 0.5rem;
-    margin-bottom: 1rem;
-  }
-`;
-
-const SkillsLogo = styled.img`
-  height: 3rem;
-  margin: 0 auto;
-`;
-
-const StyledUl = styled.ul`
-  margin-top: 0.2rem;
-  padding-left: 0rem;
-  list-style: none;
-`;
-
-const StyledLi = styled.li`
-  font-size: 1.1rem;
-  margin-bottom: 0.5rem;
-  line-height: 1.8rem;
-`;
-
-const Category = styled.span`
-  font-family: 'Open Sans', sans-serif;
-  color: inherit;
-  opacity: 0.7;
-`;
-
-const SkillName = styled.div`
-  margin-top: 1rem;
-`;
