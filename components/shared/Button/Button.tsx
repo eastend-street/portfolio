@@ -1,10 +1,10 @@
-import React from 'react';
+import type { ComponentPropsWithoutRef } from 'react';
 
-const Button: React.FC<React.PropsWithChildren> = (props) => (
-  <button
-    className="text-inherit block bg-transparent border border-black/70 rounded-none py-[0.7rem] px-2 my-2 mx-4 w-48 transition-opacity duration-300 cursor-pointer outline-none font-sans max-[600px]:m-2 hover:opacity-70"
-    {...props}
-  />
-);
-
-export default Button;
+export default function Button(props: ComponentPropsWithoutRef<'button'>) {
+  return (
+    <button
+      className="text-inherit block bg-transparent border border-black/70 rounded-none py-[0.7rem] px-2 my-2 mx-4 w-48 transition-opacity duration-300 cursor-pointer outline-none font-sans max-[600px]:m-2 hover:opacity-70"
+      {...props}
+    />
+  );
+}

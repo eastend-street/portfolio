@@ -1,27 +1,30 @@
-import React from 'react';
+import type { ReactNode } from 'react';
 
-interface ExternalLink {
+interface ExternalLinkProps {
   name?: string;
-  href: string | undefined;
-  children: React.ReactNode;
+  href?: string;
+  children: ReactNode;
   target?: string;
 }
 
-const ExternalLink: React.FC<ExternalLink> = ({
+export default function ExternalLink({
   name = '',
   href,
   target = '_blank',
   children,
-}) => (
-  <>
-    {href ? (
-      <a href={href} target={target} data-testid={`external-link-${name}`}>
-        {children}
-      </a>
-    ) : (
-      <>{children}</>
-    )}
-  </>
-);
+}: ExternalLinkProps) {
+  if (!href) {
+    return <>{children}</>;
+  }
 
-export default ExternalLink;
+  return (
+    <a
+      href={href}
+      target={target}
+      rel={target === '_blank' ? 'noopener noreferrer' : undefined}
+      data-testid={`external-link-${name}`}
+    >
+      {children}
+    </a>
+  );
+}
