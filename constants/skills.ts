@@ -2,15 +2,15 @@ const SKILLS = {
   specialties: [
     {
       name: 'React',
-      imagePath: 'assets/images/logo/react.svg',
+      imagePath: '/assets/images/logo/react.svg',
     },
     {
       name: 'TypeScript',
-      imagePath: 'assets/images/logo/typescript.svg',
+      imagePath: '/assets/images/logo/typescript.svg',
     },
     {
       name: 'JavaScript',
-      imagePath: 'assets/images/logo/javascript.svg',
+      imagePath: '/assets/images/logo/javascript.svg',
     },
   ],
   otherSkills: [

@@ -1,4 +1,3 @@
-import React from 'react';
 import Link, { LinkProps } from 'next/link';
 import Button from './Button';
 
@@ -8,15 +7,20 @@ interface LinkButtonProps extends LinkProps {
   target?: string;
 }
 
-const LinkButton: React.FC<LinkButtonProps> = ({
+export default function LinkButton({
   name,
   href,
   target = '_self',
   ...restProps
-}) => (
-  <Link href={href} target={target} data-testid={`link-${name}`} {...restProps}>
-    <Button>{name}</Button>
-  </Link>
-);
-
-export default LinkButton;
+}: LinkButtonProps) {
+  return (
+    <Link
+      href={href}
+      target={target}
+      data-testid={`link-${name}`}
+      {...restProps}
+    >
+      <Button>{name}</Button>
+    </Link>
+  );
+}

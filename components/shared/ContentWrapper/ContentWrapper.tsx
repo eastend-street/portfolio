@@ -1,11 +1,9 @@
-import React, { FC } from 'react';
+import type { ReactNode } from 'react';
 
 interface ContentWrapperProps {
-  children: React.ReactNode;
+  children: ReactNode;
 }
 
-const ContentWrapper: FC<ContentWrapperProps> = ({ children }) => (
-  <div className="max-w-[1280px] mx-auto">{children}</div>
-);
-
-export default ContentWrapper;
+export default function ContentWrapper({ children }: ContentWrapperProps) {
+  return <div className="max-w-[1280px] mx-auto">{children}</div>;
+}

@@ -1,4 +1,3 @@
-import React from 'react';
 import { render, screen } from '@testing-library/react';
 import SKILLS from 'constants/skills';
 import About from './About';
