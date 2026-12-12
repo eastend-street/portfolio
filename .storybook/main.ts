@@ -1,16 +1,13 @@
-const path = require('path');
+import type { StorybookConfig } from '@storybook/nextjs';
 
-module.exports = {
-  stories: ['../**/*.stories.mdx', '../**/*.stories.@(js|jsx|ts|tsx)'],
-  addons: ['@storybook/addon-links', '@storybook/addon-essentials'],
-  framework: '@storybook/react',
-  core: {
-    builder: 'webpack5',
+const config: StorybookConfig = {
+  stories: ['../**/*.stories.@(js|jsx|ts|tsx|mdx)'],
+  addons: ['@storybook/addon-links'],
+  framework: {
+    name: '@storybook/nextjs',
+    options: {},
   },
   staticDirs: ['../public'],
-  typescript: { reactDocgen: false },
-  webpackFinal: async (config, { configType }) => {
-    config.resolve.modules = [path.resolve(__dirname, '..'), 'node_modules'];
-    return config;
-  },
 };
+
+export default config;

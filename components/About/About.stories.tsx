@@ -1,16 +1,16 @@
-import React from 'react';
-import { ComponentStory, ComponentMeta } from '@storybook/react';
+import type { Meta, StoryObj } from '@storybook/nextjs';
 
 import About from './About';
 
-export default {
+const meta: Meta<typeof About> = {
   title: 'Components/About',
   component: About,
   parameters: {
     layout: 'fullscreen',
   },
-} as ComponentMeta<typeof About>;
+};
 
-const Template: ComponentStory<typeof About> = (args) => <About {...args} />;
+export default meta;
+type Story = StoryObj<typeof About>;
 
-export const Default = Template.bind({});
+export const Default: Story = {};

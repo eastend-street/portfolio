@@ -1,11 +1,13 @@
-import React from 'react';
-import { Story, ComponentMeta } from '@storybook/react';
+import type { Meta, StoryObj } from '@storybook/nextjs';
 
 import Footer from './Footer';
 
-export default {
+const meta: Meta<typeof Footer> = {
   title: 'Components/Footer',
   component: Footer,
-} as ComponentMeta<typeof Footer>;
+};
 
-export const Default = {};
+export default meta;
+type Story = StoryObj<typeof Footer>;
+
+export const Default: Story = {};
