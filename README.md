@@ -1,12 +1,12 @@
 # Portfolio
 
-Personal portfolio website for Jun Yamada, built with Next.js (Pages Router), React, TypeScript, and Tailwind CSS.
+Personal portfolio website built with Next.js, React, TypeScript, and Tailwind CSS.
 
 Website: https://junyamada.vercel.app/
 
 ## Tech Stack
 
-- **Core**: Next.js 16 (Pages Router), React 19, TypeScript, Tailwind CSS v4, Node.js (`>=22.0.0`)
+- **Core**: Next.js 16, React 19, TypeScript, Tailwind CSS v4, Node.js (`>=22.0.0`)
 - **Testing & Verification**: Vitest, React Testing Library, Playwright (E2E, Visual Regression, `@axe-core/playwright`), Stryker (Mutation Testing), Storybook, Lighthouse CI
 - **Linting & Architecture**: `oxlint`, ESLint, `oxfmt`, `knip`, `archgate`, `lefthook`
 - **Hosting & CI**: Vercel, GitHub Actions
@@ -50,14 +50,14 @@ constants/   --- Pure static site metadata and skills data
 docs/        --- Engineering documentation (English & Japanese)
 e2e/         --- Playwright E2E, visual regression, and accessibility tests
 eslint/      --- Custom ESLint configs (anti-escape & boundary rules)
-pages/       --- Next.js Pages Router
+pages/       --- Next.js routes
 public/      --- Static image assets
 styles/      --- Global CSS (Tailwind CSS v4) and fonts
 ```
 
 ## Engineering Harness
 
-This repository uses deterministic quality gates—including Git hooks (`lefthook`), anti-escape and boundary ESLint rules, ArchGate ADRs, Stryker mutation testing, Playwright visual/a11y tests, Lighthouse CI, and bilingual Issue/PR checks.
+This repository uses deterministic quality gates, including Git hooks (`lefthook`), anti-escape and boundary ESLint rules, ArchGate ADRs, Stryker mutation testing, Playwright visual/a11y tests, Lighthouse CI, and bilingual Issue/PR checks.
 
 For full details, see [Engineering Harness & Quality Gates](./docs/harness.md).
 
