@@ -1,14 +1,19 @@
 import React from 'react';
 import styled from 'styled-components';
 import ExternalLink from 'components/shared/ExternalLink';
-import { GITHUB_URL } from 'constants/info';
+import { GITHUB_URL, LINKEDIN_URL } from 'constants/info';
 import mq from 'styles/mediaQuery';
 
 const Footer: React.FC = () => (
   <Container>
-    <ExternalLink href={GITHUB_URL}>
-      <SocialLogo src="assets/images/logo/github.png" alt="Github" />
-    </ExternalLink>
+    <SocialLinks>
+      <ExternalLink href={GITHUB_URL}>
+        <SocialLogo src="assets/images/logo/github.png" alt="Github" />
+      </ExternalLink>
+      <ExternalLink href={LINKEDIN_URL}>
+        <SocialLogo src="assets/images/logo/linkedin.png" alt="LinkedIn" />
+      </ExternalLink>
+    </SocialLinks>
     <Copyright>
       &copy; Jun Yamada {new Date().getFullYear()} All rights reserved.
     </Copyright>
@@ -26,6 +31,13 @@ const Container = styled.footer`
   }
 `;
 
+const SocialLinks = styled.div`
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+`;
+
 const Copyright = styled.p`
   text-align: center;
   color: #aea9a5;
@@ -33,11 +45,10 @@ const Copyright = styled.p`
 `;
 
 const SocialLogo = styled.img`
-  text-align: center;
+  display: block;
   height: 2rem;
-  margin: auto 1rem;
   transition: 0.5s;
-  :hover {
+  &:hover {
     opacity: 0.7;
   }
 `;
